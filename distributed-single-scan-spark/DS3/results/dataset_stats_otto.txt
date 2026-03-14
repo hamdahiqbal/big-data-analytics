@@ -1,0 +1,6 @@
+dataset=Otto
+m=61878
+n=312
+avg_len=93.0
+max_len=93
+encoding=quantile_bins=10, relError=0.001

@@ -1,0 +1,6 @@
+dataset=Higgs_subset
+m=100000
+n=251
+avg_len=28.0
+max_len=28
+encoding=quantile_bins=10, relError=0.001
